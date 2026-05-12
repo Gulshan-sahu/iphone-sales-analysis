@@ -1,0 +1,107 @@
+# 📱 ShopSmart Sales Analytics Dashboard
+
+![Power BI](https://img.shields.io/badge/Power%20BI-2026.02-F2C811?style=flat&logo=powerbi&logoColor=black)
+![Status](https://img.shields.io/badge/Status-Active-brightgreen)
+![Category](https://img.shields.io/badge/Category-iPhone%20Sales-blue)
+
+## 📌 Overview
+
+**ShopSmart Sales Analytics Dashboard** is an interactive Power BI report built to analyze iPhone sales performance across regions, customer segments, and product categories. It provides key business insights including total sales, profit, and order trends over time.
+
+---
+
+## 📷 Dashboard Preview
+
+<p align="center">
+  <img src="screenshots/dashboard.png" alt="ShopSmart Sales Analytics Dashboard" width="100%">
+</p>
+
+---
+
+## 📈 Key Metrics
+
+| Metric | Value |
+|--------|-------|
+| 💰 Total Sales | **614.84M** |
+| 💹 Total Profit | **205.90M** |
+| 🔢 Total Orders | **10.00K** |
+
+---
+
+## 📊 Dashboard Overview
+
+### Page 1 — Sales Analytics
+
+| Visual | Type | Insight |
+|--------|------|---------|
+| 💰 Total Sales | KPI Card | 614.84M overall sales |
+| 💹 Total Profit | KPI Card | 205.90M total profit |
+| 🔢 Order Count | KPI Card | 10,000 orders |
+| 📈 Sales Trend | Line Chart | Monthly sales by year (2024, 2025, 2026) |
+| 🍩 Sales by Category | Donut Chart | Electronics 86.95%, Furniture 10.91%, Accessories 1.82%, Stationery |
+| 📊 Sales by Region | Clustered Bar Chart | North, Central, West, East, South |
+| 📊 Sales by Customer Segment | Clustered Column Chart | Online, Wholesale, Corporate, Retail |
+| 🔽 Year Filter | Slicer | Filter by 2024 / 2025 / 2026 |
+
+---
+
+## 🗂️ Data Model
+
+The report is powered by the **`shopsmart sales`** table with the following fields:
+
+| Field | Type | Description |
+|-------|------|-------------|
+| `order_id` | ID | Unique order identifier |
+| `order_date` | Date | Date of the order |
+| `order_month` | Number | Month number |
+| `order_month_name` | Text | Month name |
+| `order_year` | Number | Year of the order |
+| `product_name` | Text | iPhone product name |
+| `category` | Text | Product category |
+| `customer_name` | Text | Customer name |
+| `customer_segment` | Text | Online / Wholesale / Corporate / Retail |
+| `region` | Text | Sales region |
+| `total_sales` | Decimal | Total sales amount |
+| `profit` | Decimal | Profit amount |
+| `cost` | Decimal | Cost amount |
+| `quantity` | Number | Units sold |
+| `unit_price` | Decimal | Price per unit |
+| `discount_pct` | Decimal | Discount percentage |
+
+---
+
+## 🚀 How to Open
+
+1. Download [`project.pbix`](./project.pbix)
+2. Open with [Power BI Desktop](https://powerbi.microsoft.com/desktop) (version **2026.02** or later)
+3. If prompted for credentials, go to **Home → Transform Data → Data Source Settings**
+
+---
+
+## ☁️ Publishing to Power BI Service
+
+1. Open `project.pbix` in Power BI Desktop
+2. Click **Home → Publish**
+3. Select your target **Workspace**
+4. Access the live dashboard at [app.powerbi.com](https://app.powerbi.com)
+
+---
+
+## 🛠️ Requirements
+
+- Power BI Desktop **2026.02+**
+- Microsoft account (for Power BI Service publishing)
+
+---
+
+## 📝 Version History
+
+| Version | Date | Notes |
+|---------|------|-------|
+| v1.0 | 2026-04-02 | Initial release — ShopSmart Sales Analytics Dashboard |
+
+---
+
+## 📬 Contact
+
+For questions or contributions, please open an [Issue](../../issues) or submit a [Pull Request](../../pulls).
